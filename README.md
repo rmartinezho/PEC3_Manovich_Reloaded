@@ -25,7 +25,7 @@
 
 Como bien dice Manovich en El software toma el mando:
 
-    La «revolución digital» es distinta a todas las demás revoluciones tecnoculturales anteriores. La capacidad de simular, no sencillamente uno o dos, sino la mayoría de medios de un ordenador, junto a las capacidades informáticas de control de procesos en tiempo real, cálculos, transformación de datos, comprobación de hipótesis y envío de información por red, abre un espacio de posibilidades creativas prácticamente infinito (p. 371)
+La «revolución digital» es distinta a todas las demás revoluciones tecnoculturales anteriores. La capacidad de simular, no sencillamente uno o dos, sino la mayoría de medios de un ordenador, junto a las capacidades informáticas de control de procesos en tiempo real, cálculos, transformación de datos, comprobación de hipótesis y envío de información por red, abre un espacio de posibilidades creativas prácticamente infinito (p. 371)
 
 Por ello decidí investigar sobre los conciertos de Fortnite y los filtros de Snapchat, ya que no se conformaron con ser una aplicación más, sino que han arriesgado implementando nuevas mezclas de software.
 Otra de las cosas que Manovich menciona es que “otra forma de categorizar los híbridos de medios es preguntándonos si un híbrido concreto ofrece nuevas formas de representar el mundo o de navegar por estas representaciones” (p. 216).
